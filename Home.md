@@ -1,1 +1,10 @@
-Welcome to the policyengine-app wiki!
+# PolicyEngine App Wiki
+
+Welcome to the official wiki of the PolicyEngine front-end application. This wiki remains under construction.
+
+The structure of the repository is as shown below:
+
+| Topic                                                 | Description                                                  |
+| ----------------------------------------------------- | ------------------------------------------------------------ |
+
+This wiki is adapted from a [template](https://github.com/shekhargulati/project-wiki-template) created by GitHub user shekhargulati.
