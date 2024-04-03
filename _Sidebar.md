@@ -1,2 +1,2 @@
-- [Home](Home.md)
-- [What Is PolicyEngine?](What_Is_PolicyEngine.md)
+- [Home](Home)
+- [What Is PolicyEngine?](What_Is_PolicyEngine)
