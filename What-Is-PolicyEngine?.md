@@ -1,5 +1,3 @@
-# What is PolicyEngine?
-
 PolicyEngine is a non-profit with the mission of computing the impact of public policy for the world. 
 
 PolicyEngine's free, open-source software packages model tax and benefit systems, the rules that define how governments spend their money. PolicyEngine primarily models the US and UK, with some support for Canada, Nigeria, and Israel, as well. 
