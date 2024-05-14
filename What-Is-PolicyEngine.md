@@ -22,7 +22,7 @@ PolicyEngine’s country packages (linked below) contain microsimulation models 
 
 [PolicyEngine App](https://www.github.com/PolicyEngine/policyengine-app) serves as the front end for the live PolicyEngine website and is written in ReactJS, with some minimal parts utilizing Python or TypeScript, as well.
 
-![PolicyEngine architecutre diagram](./images/PolicyEngine%20Architecture.svg)
+![PolicyEngine architecture diagram](./images/PolicyEngine%20Architecture.svg)
 
 ## How do users interact with PolicyEngine modelling?
 
