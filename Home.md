@@ -6,6 +6,6 @@ The structure of the repository is as shown below:
 
 | Topic                                                 | Description                                                  |
 | ----------------------------------------------------- | ------------------------------------------------------------ |
-| [What is PolicyEngine?](What_Is_PolicyEngine.md)      | An overview of who we are and what we do                     |
+| [What is PolicyEngine](<What Is PolicyEngine.md>)     | An overview of who we are and what we do                     |
 
 This wiki is adapted from a [template](https://github.com/shekhargulati/project-wiki-template) created by GitHub user shekhargulati.
