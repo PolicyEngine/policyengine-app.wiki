@@ -1,2 +1,4 @@
 - [Home](Home)
 - [What Is PolicyEngine](<What Is PolicyEngine>)
+- [Getting Started](<Getting Started>)
+- [Contributions](Contributions)
