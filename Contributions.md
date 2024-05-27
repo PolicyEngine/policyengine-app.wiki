@@ -8,7 +8,8 @@ Issue assignments are not required in order to contribute. If you see an open is
 ## Contributing
 PolicyEngine follows the industry standard open-source contributions Git workflow:
 
-- Keep your fork's "master" branch in sync with the original repo by pulling the original repo's code at times; typically (if the original repo is called "upstream" by Git) this means running `git pull upstream master`, then `git push origin master` to sync the code to your local repo
+- Add PolicyEngine as an "upstream" source by running `git remote add upstream https://github.com/PolicyEngine/policyengine-app.git`
+- Keep your fork's "master" branch in sync with the original repo by pulling the original repo's code at times by running `git pull upstream master`, then `git push origin master` to sync the code to your local repo
 - Create branches on your fork off of your master or main branch. Periodically, if you're working on something for a while, you might also run `git rebase master` within your feature branch to sync your code with any new changes.
 - When you're done with the feature or bug fix, open the PR from your branch to the live `master` branch.
 
