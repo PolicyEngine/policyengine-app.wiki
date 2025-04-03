@@ -1,3 +1,7 @@
+Blog post rules:
+- Must be a (proposed) change in law, not just policy
+- Must be a single actor changing the law- don't do an analysis of reforms by multiple legislatures
+
 Structure and formatting
 
   - Use ## for section headings, ### for subsections
